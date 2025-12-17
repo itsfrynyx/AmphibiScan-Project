@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "125984184766",
+    "project_id": "amphianscan",
+    "storage_bucket": "amphianscan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125984184766:android:dd44f73a3f90f7bd4301ef",
+        "android_client_info": {
+          "package_name": "com.amphibiscan.amphibiscan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEGljrErku98Z_hXWjVeVLYZyIpiPa_qg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

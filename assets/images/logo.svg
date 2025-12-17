@@ -1,0 +1,36 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="greenGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2E7D32;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#66BB6A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="60" cy="60" r="55" fill="url(#greenGradient)" />
+  
+  <!-- Frog silhouette -->
+  <path d="M 60 35 
+           C 45 35, 35 45, 35 60
+           C 35 75, 45 85, 60 85
+           C 75 85, 85 75, 85 60
+           C 85 45, 75 35, 60 35
+           Z
+           M 45 55
+           C 47 53, 49 53, 51 55
+           C 49 57, 47 57, 45 55
+           Z
+           M 69 55
+           C 71 53, 73 53, 75 55
+           C 73 57, 71 57, 69 55
+           Z
+           M 50 70
+           C 55 75, 65 75, 70 70"
+        fill="white" 
+        stroke="white" 
+        stroke-width="2"/>
+  
+  <!-- Water ripples -->
+  <ellipse cx="60" cy="90" rx="25" ry="8" fill="white" opacity="0.3"/>
+  <ellipse cx="60" cy="95" rx="20" ry="5" fill="white" opacity="0.2"/>
+</svg>
